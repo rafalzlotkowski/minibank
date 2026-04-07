@@ -9,7 +9,7 @@ import { Transaction } from '../models/transaction';
 export class AccountService {
   private initialAccount: Account = {
     id: 1,
-    balance: 5000,
+    balance: 6000,
     transactions: [],
   };
   private accountSubject = new BehaviorSubject<Account>(this.initialAccount);
